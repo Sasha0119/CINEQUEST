@@ -1,0 +1,6 @@
+{
+  "name": "CineQuest",
+  "description": "A cinematic movie discovery platform with AI-powered semantic search, immersive transitions, and personalized watchlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
